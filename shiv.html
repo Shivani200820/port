@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Display Properties</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+
+        body{
+            font-family: Arial;
+            padding: 20px;
+            background-color: #f2f2f2;
+        }
+
+        h1{
+            color: darkblue;
+        }
+
+        .box{
+            border: 2px solid black;
+            padding: 15px;
+            margin: 10px;
+            background-color: lightyellow;
+        }
+
+        /* BLOCK */
+        .block{
+            display: block;
+            background-color: lightblue;
+        }
+
+        /* INLINE */
+        .inline{
+            display: inline;
+            background-color: lightgreen;
+        }
+
+        /* INLINE-BLOCK */
+        .inlineblock{
+            display: inline-block;
+            width: 150px;
+            height: 80px;
+            background-color: orange;
+        }
+
+        /* NONE */
+        .none{
+            display: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Display Properties</h1>
+
+    <!-- BLOCK -->
+    <h2>1. display: block</h2>
+
+    <div class="box block">
+        I am a BLOCK element.
+    </div>
+
+    <div class="box block">
+        I take full width of the page.
+    </div>
+
+
+    <!-- INLINE -->
+    <h2>2. display: inline</h2>
+
+    <span class="box inline">Inline 1</span>
+    <span class="box inline">Inline 2</span>
+    <span class="box inline">Inline 3</span>
+
+
+    <!-- INLINE-BLOCK -->
+    <h2>3. display: inline-block</h2>
+
+    <div class="box inlineblock">
+        Box 1
+    </div>
+
+    <div class="box inlineblock">
+        Box 2
+    </div>
+
+    <div class="box inlineblock">
+        Box 3
+    </div>
+
+
+    <!-- NONE -->
+    <h2>4. display: none</h2>
+
+    <p>This text is visible.</p>
+
+    <p class="none">
+        This text is hidden because display is none.
+    </p>
+
+</body>
+</html>
